@@ -177,7 +177,9 @@ carries no metamodel front matter and the validator does not read it.
 Before analysis, implementation, PR review or convergence, read
 `CONTRIBUTING.md`, especially
 [the proportionate specification and review pilot](CONTRIBUTING.md#proportionate-specification-and-review-pilot).
-It defines a temporary explicit override of the mandatory Pugh-matrix rule;
+The pilot section has the precedence of this `AGENTS.md`, above local and
+toolkit skills. It defines a temporary explicit override of the mandatory
+Pugh-matrix rule;
 all other toolkit rules remain in force.
 
 ## Pull Request Workflow
