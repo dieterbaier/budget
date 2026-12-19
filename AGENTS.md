@@ -172,6 +172,14 @@ contract.
 `progress/` is working state, not documentation. It stays outside `docs/`, so it
 carries no metamodel front matter and the validator does not read it.
 
+## Required project policy
+
+Before analysis, implementation, PR review or convergence, read
+`CONTRIBUTING.md`, especially
+[the proportionate specification and review pilot](CONTRIBUTING.md#proportionate-specification-and-review-pilot).
+It defines a temporary explicit override of the mandatory Pugh-matrix rule;
+all other toolkit rules remain in force.
+
 ## Pull Request Workflow
 
 Changes reach `main` through pull requests. `main` is protected — a required
