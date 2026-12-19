@@ -234,11 +234,13 @@ Tracking and observations: https://github.com/dieterbaier/budget/issues/88.
 Upstream consolidation: https://github.com/docs-as-code-toolkit/architecture-knowledge-toolkit/issues/118.
 
 This is an explicit temporary project override of the toolkit's ADR skill,
-ADR writing guide and semantic contract **only for mandatory Pugh matrices**:
-a concise qualitative comparison may replace the matrix when it preserves the
-decision rationale; explain that choice in the ADR. Keep genuine alternatives
-and their trade-offs; do not invent alternatives to fill a template. All other
-toolkit rules continue to apply.
+ADR writing guide, semantic contract and `templates/adr.adoc` **only for
+mandatory Pugh matrices**, including repetitions in bootstrap guidance, prompts
+and examples: a concise qualitative comparison may replace the matrix when it
+preserves the decision rationale; explain that choice in the ADR. In a new ADR,
+replace the template's `Pugh Matrix` section with `Qualitative Comparison` when
+using the exception. Keep genuine alternatives and their trade-offs; do not
+invent alternatives to fill a template. All other toolkit rules continue to apply.
 
 - Assess architecture impact on every relevant change. Create or extend an
   artifact only for a concrete affected concern; cite existing coverage when
@@ -254,11 +256,15 @@ toolkit rules continue to apply.
   requirement**, separately from severity and convergence disposition. A blocker
   cites an existing requirement/contract or an evidenced correctness, security
   or regression risk. Newly discovered serious defects may block even when the
-  acceptance criteria omitted them. Improvements do not block by themselves.
+  acceptance criteria omitted them. Map blockers to P0/P1 with that evidence;
+  an unsupported P0/P1 claim must be corrected, not used to block. Improvements
+  are P2/P3 and do not block by themselves.
 - A new requirement needs an explicit owner scope decision. Do not silently add
   it to acceptance criteria or implement it merely to end successive reviews.
-  Existing unmet obligations remain blockers. Use the toolkit's convergence
-  result states, finding dispositions and blocker kinds unchanged.
+  Defer out-of-scope new requirements to a linked follow-up issue. If an owner
+  scope decision is necessary to judge this change, report `blocked` with kind
+  `pending` and name the decision. Existing unmet obligations remain blockers.
+  Use the toolkit's convergence result states, dispositions and kinds unchanged.
 - Distinguish a quality target from its evidence: implemented, partially verified
   or outstanding. Name the check and its next verification step where missing;
   neither an unexecuted check nor a green unrelated test proves fulfillment.
@@ -270,10 +276,21 @@ as the observation sample; this policy PR does not count. Eligible means product
 feature, behavior-changing fix or refactoring. Register each PR in the tracking
 issue at opening, use the earliest three registrations, and add one short note
 at completion about review rounds, errors prevented or discovered late, and
-documentation rework/effort. Use the existing issue; create no reporting file.
+documentation rework/effort, whether an ADR was created or amended, and whether
+the Pugh exception was used (yes/no/not applicable, with rationale). Review rounds
+count substantive reviewer assessments, including re-reviews; exclude author
+responses and standalone convergence reports. For comparison, record the last
+three comparable merged implementation PRs before the pilot, using the same
+definition; mark unavailable evidence as unknown rather than zero. Record
+review-driven documentation rework separately from final documentation scope;
+do not infer elapsed effort from a diff. Use the existing issue; create no
+reporting file. These small, nonrandom samples support learning, not a causal
+claim of improvement.
 
 After the third PR, summarize there and request the owner's retain/adjust/stop
 decision. The policy continues pending that decision. Remove this temporary
-override when equivalent upstream rules are verified in the toolkit actually
-resolved by this project, or when the owner explicitly ends it; do not silently
-change a toolkit pin or vendored tooling as part of this pilot.
+override only after equivalent upstream rules are verified at the recorded
+pinned public toolkit reference in `AGENTS.md` and the relevant vendored
+templates/tooling are aligned, or when the owner explicitly ends it. A newer
+environment-variable or local-checkout resolution alone is insufficient. Do not
+silently change the recorded pin or vendored tooling as part of this pilot.
