@@ -17,6 +17,8 @@ it, and writing down the practices that emerge here.
       #73
 * [x] The backtick rule for domain terms — added to `language-profile` as a
       cross-register rule, merged as PR #75 under #68
+* [x] Activate the proportionate-specification pilot — #88, merged as PR #89
+* [ ] Observe the first three eligible implementation PRs and evaluate the pilot — #88
 * [ ] Check the language rules that can be checked — #72. After #76, so it does
       not start life red
 * [ ] Remaining half of #45: replace ADR-001's hand-written admonition with the
@@ -48,6 +50,12 @@ application code rather than out of documentation work.
 named by their registered identifier in backticks, in every register. It came out
 of the glossary work rather than out of skill work, which is where the useful
 ones seem to come from.
+
+The proportionate-specification and review pilot is active through CONTRIBUTING.md
+and the mandatory AGENTS.md entry point. #88 owns the three observations and the
+owner evaluation. The policy PR is excluded; all observation slots are pending.
+Existing gates and human acceptance remain required. No efficiency improvement
+has been established. Upstream adoption is tracked in toolkit #118.
 
 == Open in this topic
 

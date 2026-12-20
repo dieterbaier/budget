@@ -40,6 +40,8 @@ include::2026-08-01-rules-that-could-not-be-followed.adoc[]
 
 include::2026-08-02-true-on-the-page.adoc[]
 
+include::2026-12-19-a-pilot-was-not-a-result.adoc[]
+
 include::toolkit-validation.adoc[]
 
 include::working-agreements.adoc[]
