@@ -1,0 +1,37 @@
+== Day 9 — 19 December 2026: a pilot was not a result
+
+We had a reason to make the harness less prescriptive, but not evidence that the
+replacement worked. The independent letterwright review (#158 in that project)
+led to the bounded pilot in #88. PR #89 put it into CONTRIBUTING.md and made
+AGENTS.md require reading it. We verified that the PR merged as
+3d4ef477cf7bac7a258661f4cb6bc650e091ece3.
+
+=== Putting a lesson in the entry point gave it a place to act
+
+The pilot separated evidenced blockers, improvements and new requirements. It
+kept the existing gates and human decisions, while permitting a concise
+qualitative alternative comparison where the blanket Pugh matrix added no
+useful distinction. The exception still required its reason.
+
+This was method work. It changed no application behaviour and did not itself
+count towards the three implementation PRs. All three observation slots in #88
+were still pending when we read them at clock-out. Calling the policy a measured
+improvement then would have confused installing a method with evaluating it.
+
+The historical comparison in #88 also named unknowns. Missing review records
+were not zero rounds, and final documentation size was not review effort.
+We left those limits visible rather than inventing a baseline.
+
+=== What this closing run read
+
+* #88 and merged PR #89; the recent merged-PR list and main commits for 19 December.
+* Remote branch list: main only at 3d4ef477; no open PR before this diary handoff.
+* All three progress files, diary index, open threads, working agreements and toolkit validation.
+* AGENTS.md, local clock-out, diary and language-profile skills; toolkit clock-in,
+  clock-out and commit-message on main. The recorded toolkit 1197086 clock-out
+  could not be fetched (404), so the current upstream text was used as the fallback.
+
+We closed the day. The pilot evaluation remained in #88 and upstream #118.
+This diary handoff still required integration through a pull request; no direct
+main write was made. Local uncommitted work was unavailable in this remote run.
+
